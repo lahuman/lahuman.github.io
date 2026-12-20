@@ -1,12 +1,32 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.9.0">Jekyll</generator><link href="https://lahuman.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://lahuman.github.io/" rel="alternate" type="text/html" /><updated>2026-12-20T19:50:34+09:00</updated><id>https://lahuman.github.io/feed.xml</id><title type="html">lahuman</title><subtitle>열심히 사는 아저씨</subtitle><entry><title type="html">CVE 데일리로 우리 서버에 필요한 보안 패치 찾기</title><link href="https://lahuman.github.io/cve-daily-development/" rel="alternate" type="text/html" title="CVE 데일리로 우리 서버에 필요한 보안 패치 찾기" /><published>2026-12-20T00:00:00+09:00</published><updated>2026-12-20T00:00:00+09:00</updated><id>https://lahuman.github.io/cve-daily-development</id><content type="html" xml:base="https://lahuman.github.io/cve-daily-development/">&lt;blockquote&gt;
-  &lt;p&gt;Node.js에 심각한 취약점이 나왔다는데, 우리 서비스도 오늘 업데이트해야 하나요?&lt;/p&gt;
-&lt;/blockquote&gt;
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.9.0">Jekyll</generator><link href="https://lahuman.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://lahuman.github.io/" rel="alternate" type="text/html" /><updated>2026-12-20T19:59:39+09:00</updated><id>https://lahuman.github.io/feed.xml</id><title type="html">lahuman</title><subtitle>열심히 사는 아저씨</subtitle><entry><title type="html">CVE 데일리에서 개인정보 유출 소식과 서버 보안 패치 확인하기</title><link href="https://lahuman.github.io/cve-daily-development/" rel="alternate" type="text/html" title="CVE 데일리에서 개인정보 유출 소식과 서버 보안 패치 확인하기" /><published>2026-12-20T00:00:00+09:00</published><updated>2026-12-20T00:00:00+09:00</updated><id>https://lahuman.github.io/cve-daily-development</id><content type="html" xml:base="https://lahuman.github.io/cve-daily-development/">&lt;p&gt;개인정보 유출 기사를 보면 먼저 회사 이름부터 찾게 됩니다. 내가 가입한 곳이라면 그다음엔 &lt;strong&gt;무슨 정보가 유출됐고, 지금 내가 할 일은 무엇인지&lt;/strong&gt; 궁금해집니다.&lt;/p&gt;
 
-&lt;p&gt;이런 메시지를 받으면 제일 먼저 두 가지가 궁금합니다. &lt;strong&gt;지금 쓰는 버전도 해당될까? 해당된다면 어디까지 올려야 할까?&lt;/strong&gt;&lt;/p&gt;
+&lt;h2 id=&quot;내가-쓰는-서비스가-타임라인에-보인다면&quot;&gt;내가 쓰는 서비스가 타임라인에 보인다면?&lt;/h2&gt;
+
+&lt;p&gt;&lt;a href=&quot;/assets/img/cve-daily-breaches.png&quot;&gt;&lt;img src=&quot;/assets/img/cve-daily-breaches.png&quot; alt=&quot;CVE 데일리 개인정보 유출 사고 화면의 출처별 필터와 날짜별 타임라인&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;타임라인에는 조사 착수나 신고 소식도 포함됩니다. 기업 이름이 보인다는 사실만으로 유출이 확정되거나 내 정보가 포함됐다고 볼 수는 없습니다.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&quot;https://cve.zemeb.com/breaches&quot;&gt;개인정보 유출 타임라인 열기&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;최근 소식을 훑어볼 때는 &lt;strong&gt;타임라인&lt;/strong&gt;, 특정 서비스가 궁금할 때는 &lt;strong&gt;기업별 목록&lt;/strong&gt;을 선택하세요. 관심 있는 항목의 &lt;strong&gt;상세&lt;/strong&gt;를 열면 어떤 자료를 바탕으로 올라온 소식인지 확인할 수 있습니다.&lt;/p&gt;
+
+&lt;p&gt;예를 들어 어제 기사로 접한 사건에 오늘 회사 공지가 나왔는지 궁금하다면 &lt;strong&gt;공식자료&lt;/strong&gt;를 선택해 보세요. 기업 공지와 정부 발표를 모아 볼 수 있습니다. 보도 날짜와 실제 사고 발생일이 다를 수 있으니 원문에서 대상과 기간도 함께 확인하세요.&lt;/p&gt;
+
+&lt;h2 id=&quot;우리-서버도-오늘-패치해야-할까&quot;&gt;우리 서버도 오늘 패치해야 할까?&lt;/h2&gt;
 
 &lt;p&gt;&lt;a href=&quot;/nginx-offline-source-build/&quot;&gt;폐쇄망에서 Nginx 패치를 준비할 때&lt;/a&gt;도 버전 하나를 결정해야 필요한 파일을 챙길 수 있었습니다. 그때처럼 여러 공지를 오가며 찾던 정보를 한 화면에 모아 &lt;a href=&quot;https://cve.zemeb.com/&quot;&gt;CVE 데일리&lt;/a&gt;를 만들었습니다. CVE는 보안 취약점마다 붙이는 식별 번호입니다.&lt;/p&gt;
 
+&lt;p&gt;&lt;a href=&quot;/assets/img/cve-daily-home.png&quot;&gt;&lt;img src=&quot;/assets/img/cve-daily-home.png&quot; alt=&quot;CVE 데일리 메인 화면의 기간, 실제 악용, 수정 버전 필터와 취약점 목록&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;목록에서 &lt;strong&gt;실제 악용&lt;/strong&gt;과 &lt;strong&gt;수정 버전&lt;/strong&gt;을 나란히 볼 수 있습니다. 오늘 올라온 항목이 적다면 기간을 &lt;strong&gt;최근 7일&lt;/strong&gt;로 바꾸고 사용 중인 제품을 검색해 보세요.&lt;/p&gt;
+
 &lt;h2 id=&quot;nodejs-사례로-따라-해-보기&quot;&gt;Node.js 사례로 따라 해 보기&lt;/h2&gt;
+
+&lt;p&gt;&lt;a href=&quot;/assets/img/cve-daily-node.png&quot;&gt;&lt;img src=&quot;/assets/img/cve-daily-node.png&quot; alt=&quot;Node.js 취약점 상세 화면에서 지금 할 조치와 출처별 영향 버전, 수정 버전을 비교하는 표&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;같은 취약점인데 표의 한 줄에는 수정 버전이 있고 다른 줄에는 ‘미확인’이라고 나옵니다. 이럴 때는 맨 오른쪽 &lt;strong&gt;확인 근거&lt;/strong&gt;부터 살펴보세요. 각 출처에서 제공하는 정보의 범위가 다르기 때문입니다.&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;화면 세 장은 2026년 12월 20일에 캡처했습니다. 이미지를 누르면 원본 크기로 열립니다. 최신 상태는 아래 링크에서 확인하세요.&lt;/em&gt;&lt;/p&gt;
 
 &lt;p&gt;&lt;a href=&quot;https://cve.zemeb.com/?cve=CVE-2026-143945&quot;&gt;Node.js 상세 화면 열기 · CVE-2026-143945&lt;/a&gt;&lt;/p&gt;
 
@@ -89,7 +109,7 @@
 
 &lt;p&gt;한국어 요약은 내용을 빠르게 파악할 때 활용하고, 실제 변경 전에는 연결된 공식 권고에서 버전과 적용 조건을 한 번 더 확인해 주세요.&lt;/p&gt;
 
-&lt;p&gt;관련 글로 &lt;a href=&quot;/zero-day-in-the-ai-era/&quot;&gt;AI 시대의 제로데이와 패치 속도&lt;/a&gt;에 대한 생각도 정리했습니다.&lt;/p&gt;</content><author><name></name></author><category term="security" /><category term="cve" /><category term="ai" /><category term="automation" /><summary type="html">Node.js 긴급 취약점 소식을 받았다면? 설치 버전부터 실제 악용 여부, 수정 버전과 공식 권고까지 한 화면에서 확인해 보세요.</summary></entry><entry><title type="html">AI 시대의 제로데이, 이제 패치 속도도 경쟁력이 아닐까?</title><link href="https://lahuman.github.io/zero-day-in-the-ai-era/" rel="alternate" type="text/html" title="AI 시대의 제로데이, 이제 패치 속도도 경쟁력이 아닐까?" /><published>2026-12-20T00:00:00+09:00</published><updated>2026-12-20T00:00:00+09:00</updated><id>https://lahuman.github.io/zero-day-in-the-ai-era</id><content type="html" xml:base="https://lahuman.github.io/zero-day-in-the-ai-era/">&lt;p&gt;요즘 취약점 소식을 보다 보면 패치를 하고 돌아서기도 전에 또 새로운 취약점이 발표되는 것처럼 느껴집니다.&lt;/p&gt;
+&lt;p&gt;관련 글로 &lt;a href=&quot;/zero-day-in-the-ai-era/&quot;&gt;AI 시대의 제로데이와 패치 속도&lt;/a&gt;에 대한 생각도 정리했습니다.&lt;/p&gt;</content><author><name></name></author><category term="security" /><category term="cve" /><category term="ai" /><category term="automation" /><summary type="html">내가 가입한 서비스의 유출 소식은 타임라인에서, 운영 중인 서버의 패치 정보는 취약점 목록에서 확인해 보세요.</summary></entry><entry><title type="html">AI 시대의 제로데이, 이제 패치 속도도 경쟁력이 아닐까?</title><link href="https://lahuman.github.io/zero-day-in-the-ai-era/" rel="alternate" type="text/html" title="AI 시대의 제로데이, 이제 패치 속도도 경쟁력이 아닐까?" /><published>2026-12-20T00:00:00+09:00</published><updated>2026-12-20T00:00:00+09:00</updated><id>https://lahuman.github.io/zero-day-in-the-ai-era</id><content type="html" xml:base="https://lahuman.github.io/zero-day-in-the-ai-era/">&lt;p&gt;요즘 취약점 소식을 보다 보면 패치를 하고 돌아서기도 전에 또 새로운 취약점이 발표되는 것처럼 느껴집니다.&lt;/p&gt;
 
 &lt;p&gt;AI의 발전이 코드를 더 빠르게 작성할 수 있게 해주고 있는데, 반대로 이미 만들어진 코드를 분석하고 보안 취약점을 찾아내는 속도도 빨라지고 있습니다.&lt;/p&gt;
 
