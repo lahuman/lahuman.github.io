@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.9.0">Jekyll</generator><link href="https://lahuman.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://lahuman.github.io/" rel="alternate" type="text/html" /><updated>2026-12-22T17:06:47+09:00</updated><id>https://lahuman.github.io/feed.xml</id><title type="html">lahuman</title><subtitle>열심히 사는 아저씨</subtitle><entry><title type="html">폐쇄망에서 Nexus Repository CE를 써도 될까? OSS 전환 배경과 Harbor, zot 비교</title><link href="https://lahuman.github.io/nexus-telemetry-harbor-zot/" rel="alternate" type="text/html" title="폐쇄망에서 Nexus Repository CE를 써도 될까? OSS 전환 배경과 Harbor, zot 비교" /><published>2026-12-22T00:00:00+09:00</published><updated>2026-12-22T00:00:00+09:00</updated><id>https://lahuman.github.io/nexus-telemetry-harbor-zot</id><content type="html" xml:base="https://lahuman.github.io/nexus-telemetry-harbor-zot/">&lt;p&gt;폐쇄망에 Docker 이미지를 올리고 관리할 저장소가 필요했습니다. Maven 저장소로 익숙한 Nexus가 먼저 떠올랐습니다. 그런데 &lt;a href=&quot;https://help.sonatype.com/en/nexus-repository-telemetry.html&quot;&gt;Sonatype의 텔레메트리 문서&lt;/a&gt;를 읽다가 설치 테스트에 한 가지 질문을 더하게 됐습니다.&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.9.0">Jekyll</generator><link href="https://lahuman.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://lahuman.github.io/" rel="alternate" type="text/html" /><updated>2026-12-22T18:53:01+09:00</updated><id>https://lahuman.github.io/feed.xml</id><title type="html">lahuman</title><subtitle>열심히 사는 아저씨</subtitle><entry><title type="html">폐쇄망에서 Nexus Repository CE를 써도 될까? OSS 전환 배경과 Harbor, zot 비교</title><link href="https://lahuman.github.io/nexus-telemetry-harbor-zot/" rel="alternate" type="text/html" title="폐쇄망에서 Nexus Repository CE를 써도 될까? OSS 전환 배경과 Harbor, zot 비교" /><published>2026-12-22T00:00:00+09:00</published><updated>2026-12-22T00:00:00+09:00</updated><id>https://lahuman.github.io/nexus-telemetry-harbor-zot</id><content type="html" xml:base="https://lahuman.github.io/nexus-telemetry-harbor-zot/">&lt;p&gt;폐쇄망에 Docker 이미지를 올리고 관리할 저장소가 필요했습니다. Maven 저장소로 익숙한 Nexus가 먼저 떠올랐습니다. 그런데 &lt;a href=&quot;https://help.sonatype.com/en/nexus-repository-telemetry.html&quot;&gt;Sonatype의 텔레메트리 문서&lt;/a&gt;를 읽다가 설치 테스트에 한 가지 질문을 더하게 됐습니다.&lt;/p&gt;
 
 &lt;p&gt;&lt;strong&gt;오늘 성공한 &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;docker push&lt;/code&gt;가 한 달 뒤 긴급 패치 때도 성공할까?&lt;/strong&gt;&lt;/p&gt;
 
@@ -19,7 +19,7 @@
   &lt;/thead&gt;
   &lt;tbody&gt;
     &lt;tr&gt;
-      &lt;td&gt;CE 3.98 미만&lt;/td&gt;
+      &lt;td&gt;CE 3.97.x&lt;/td&gt;
       &lt;td&gt;10일&lt;/td&gt;
     &lt;/tr&gt;
     &lt;tr&gt;
@@ -62,6 +62,164 @@
 &lt;p&gt;여기부터는 제 해석입니다. 무료판에서도 더 큰 시스템을 구축할 수 있게 되면서, 기능 목록만으로 무료판과 유료판을 구분하기 어려워졌습니다. 사용량을 기준으로 삼으면 같은 기능을 쓰더라도 운영 규모에 따라 과금 대상을 구분할 수 있습니다. 일별 보고는 공급사가 그 기준을 확인하는 수단입니다.&lt;/p&gt;
 
 &lt;p&gt;다만 2025년의 제품 개편 발표와 이후의 텔레메트리 정책은 시점을 나눠 봐야 합니다. 당시 발표만으로 지금의 전송 실패 제재까지 처음부터 계획했다고 단정할 근거는 없습니다. 폐쇄망 운영자 입장에서 가장 큰 변화는 &lt;strong&gt;내부 저장소에 쓰기 위해 외부 서비스와의 통신까지 유지해야 한다는 점&lt;/strong&gt;입니다.&lt;/p&gt;
+
+&lt;p&gt;&lt;a id=&quot;security-comparison&quot;&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;h2 id=&quot;텔레메트리-때문에-구버전을-쓰면-어떨까&quot;&gt;텔레메트리 때문에 구버전을 쓰면 어떨까?&lt;/h2&gt;
+
+&lt;p&gt;폐쇄망에서 쓰기 제한을 피하려고 Nexus CE 3.96.7에 머무르는 방법도 생각해 봤습니다. 하지만 &lt;strong&gt;Docker 이미지 저장소를 새로 구축한다면 3.96.7에 고정하지 않겠습니다.&lt;/strong&gt; 사내망에서도 퇴사자의 계정 ID를 재사용하거나 배포 서버의 인증 정보가 유출될 수 있기 때문입니다.&lt;/p&gt;
+
+&lt;p&gt;2026년 12월 22일 기준으로 &lt;a href=&quot;https://help.sonatype.com/en/download.html&quot;&gt;Sonatype 배포판&lt;/a&gt;과 &lt;a href=&quot;https://github.com/project-zot/zot/releases/tag/v2.1.24&quot;&gt;zot 릴리스&lt;/a&gt;를 확인했습니다.&lt;/p&gt;
+
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;비교 대상&lt;/th&gt;
+      &lt;th&gt;공개 보안 공지 확인 결과&lt;/th&gt;
+      &lt;th&gt;완전 폐쇄망에서의 판단&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Nexus CE 3.96.7&lt;/td&gt;
+      &lt;td&gt;아래 CVE 10건의 영향 버전에 포함&lt;/td&gt;
+      &lt;td&gt;신규 도입 비추천&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Nexus CE 3.99.2-01&lt;/td&gt;
+      &lt;td&gt;아래 10건 모두 수정&lt;/td&gt;
+      &lt;td&gt;필수 보고 실패가 30일 누적되면 읽기 전용&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;zot Full v2.1.24&lt;/td&gt;
+      &lt;td&gt;이 버전에서 보안 공지 11건 수정&lt;/td&gt;
+      &lt;td&gt;Docker/OCI 전용이면 우선 검토&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;&lt;a href=&quot;https://help.sonatype.com/en/sonatype-nexus-repository-3-96-0-release-notes.html&quot;&gt;3.96 릴리스 노트&lt;/a&gt;는 전송 실패 알림이 운영이나 업그레이드에 영향을 주지 않는다고 설명합니다. &lt;a href=&quot;https://help.sonatype.com/en/sonatype-nexus-repository-3-97-0-release-notes.html&quot;&gt;3.97 릴리스 노트&lt;/a&gt;에는 관리자 확인과 유예 기간 이후의 제한이 명시됩니다. 이 차이만으로 3.96.7의 장기 단절 운영이나 향후 보안 패치가 보장되지는 않습니다.&lt;/p&gt;
+
+&lt;h3 id=&quot;nexus-ce-3967에-해당하는-보안-공지&quot;&gt;Nexus CE 3.96.7에 해당하는 보안 공지&lt;/h3&gt;
+
+&lt;p&gt;표의 CVE 번호를 누르면 Sonatype이 밝힌 영향 조건과 대응 방법을 확인할 수 있습니다. CVSS는 공급사가 공지한 점수입니다.&lt;/p&gt;
+
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;공식 공지&lt;/th&gt;
+      &lt;th style=&quot;text-align: right&quot;&gt;CVSS&lt;/th&gt;
+      &lt;th&gt;영향 기능&lt;/th&gt;
+      &lt;th&gt;최초 수정&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;a href=&quot;https://support.sonatype.com/hc/en-us/articles/58676340610963-CVE-2026-154392-Nexus-Repository-3-Bearer-Tokens-Not-Revoked-on-User-Deletion-2026-12-21&quot;&gt;CVE-2026-154392&lt;/a&gt;&lt;/td&gt;
+      &lt;td style=&quot;text-align: right&quot;&gt;9.1&lt;/td&gt;
+      &lt;td&gt;계정 삭제 후 Bearer 토큰 재사용&lt;/td&gt;
+      &lt;td&gt;3.99.0&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;a href=&quot;https://support.sonatype.com/hc/en-us/articles/58501754165011-CVE-2026-150117-Nexus-Repository-3-Missing-Authorization-for-Anonymous-Docker-Pulls-on-Proxy-Repositories-2026-12-17&quot;&gt;CVE-2026-150117&lt;/a&gt;&lt;/td&gt;
+      &lt;td style=&quot;text-align: right&quot;&gt;8.2&lt;/td&gt;
+      &lt;td&gt;Docker Proxy 익명 pull 제한 우회&lt;/td&gt;
+      &lt;td&gt;3.98.0&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;a href=&quot;https://support.sonatype.com/hc/en-us/articles/57946781755283-CVE-2026-136957-Nexus-Repository-3-Improper-Validation-of-Integrity-Check-Value-in-HuggingFace-Proxy-Repositories-2026-12-02&quot;&gt;CVE-2026-136957&lt;/a&gt;&lt;/td&gt;
+      &lt;td style=&quot;text-align: right&quot;&gt;8.2&lt;/td&gt;
+      &lt;td&gt;Hugging Face Proxy의 무결성 검증 오류&lt;/td&gt;
+      &lt;td&gt;3.99.0&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;a href=&quot;https://support.sonatype.com/hc/en-us/articles/57949375419155-CVE-2026-136959-Nexus-Repository-3-Code-Execution-via-Untrusted-Submodule-Processing-in-CocoaPods-Proxy-Repositories-2026-12-02&quot;&gt;CVE-2026-136959&lt;/a&gt;&lt;/td&gt;
+      &lt;td style=&quot;text-align: right&quot;&gt;7.7&lt;/td&gt;
+      &lt;td&gt;CocoaPods Proxy의 서브모듈 처리 중 코드 실행&lt;/td&gt;
+      &lt;td&gt;3.99.0&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;a href=&quot;https://support.sonatype.com/hc/en-us/articles/57946004930323-CVE-2026-136956-Nexus-Repository-3-SSRF-in-Terraform-Proxy-Repositories-2026-12-02&quot;&gt;CVE-2026-136956&lt;/a&gt;&lt;/td&gt;
+      &lt;td style=&quot;text-align: right&quot;&gt;6.9&lt;/td&gt;
+      &lt;td&gt;Terraform Proxy의 SSRF&lt;/td&gt;
+      &lt;td&gt;3.99.0&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;a href=&quot;https://support.sonatype.com/hc/en-us/articles/57951376600723-CVE-2026-136961-Nexus-Repository-3-Server-Side-Request-Forgery-in-CocoaPods-Proxy-Repositories-2026-12-02&quot;&gt;CVE-2026-136961&lt;/a&gt;&lt;/td&gt;
+      &lt;td style=&quot;text-align: right&quot;&gt;6.3&lt;/td&gt;
+      &lt;td&gt;CocoaPods Proxy의 SSRF&lt;/td&gt;
+      &lt;td&gt;3.99.0&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;a href=&quot;https://support.sonatype.com/hc/en-us/articles/58697793805203-CVE-2026-154845-Nexus-Repository-3-Incorrect-Authorization-in-Conda-Hosted-Repositories-2026-12-21&quot;&gt;CVE-2026-154845&lt;/a&gt;&lt;/td&gt;
+      &lt;td style=&quot;text-align: right&quot;&gt;6.0&lt;/td&gt;
+      &lt;td&gt;Conda Hosted 업로드 권한 검증 오류&lt;/td&gt;
+      &lt;td&gt;3.98.0&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;a href=&quot;https://support.sonatype.com/hc/en-us/articles/57950483015059-CVE-2026-136960-Nexus-Repository-3-Terraform-Hosted-Repository-Authorization-Bypass-2026-12-02&quot;&gt;CVE-2026-136960&lt;/a&gt;&lt;/td&gt;
+      &lt;td style=&quot;text-align: right&quot;&gt;6.0&lt;/td&gt;
+      &lt;td&gt;Terraform Hosted 권한 우회&lt;/td&gt;
+      &lt;td&gt;3.99.0&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;a href=&quot;https://support.sonatype.com/hc/en-us/articles/57948103767059-CVE-2026-136958-Nexus-Repository-3-Symbolic-Link-Following-in-CocoaPods-Proxy-Repositories-2026-12-02&quot;&gt;CVE-2026-136958&lt;/a&gt;&lt;/td&gt;
+      &lt;td style=&quot;text-align: right&quot;&gt;6.0&lt;/td&gt;
+      &lt;td&gt;CocoaPods Proxy의 심볼릭 링크 처리 오류&lt;/td&gt;
+      &lt;td&gt;3.99.0&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;a href=&quot;https://support.sonatype.com/hc/en-us/articles/58623789019027-CVE-2026-152658-Nexus-Repository-3-SSRF-Protection-Bypass-in-Proxy-Repositories-2026-12-21&quot;&gt;CVE-2026-152658&lt;/a&gt;&lt;/td&gt;
+      &lt;td style=&quot;text-align: right&quot;&gt;4.9&lt;/td&gt;
+      &lt;td&gt;Proxy 저장소의 SSRF 방어 우회&lt;/td&gt;
+      &lt;td&gt;3.99.0&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;&lt;strong&gt;Docker를 쓴다면 두 가지부터 확인하세요.&lt;/strong&gt;&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;삭제한 계정 ID를 다시 쓰나요?&lt;/strong&gt; CVE-2026-154392는 해당 형식의 Bearer 토큰 인증이 활성화돼 있고, 이전 사용자가 발급받은 토큰을 보유한 상태에서 같은 ID로 계정을 다시 만들면 발생할 수 있습니다. 패치 전에는 퇴사자와 폐기한 자동화 계정의 ID를 재사용하지 않는 편이 좋습니다.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Docker Hosted와 Proxy 중 무엇을 쓰나요?&lt;/strong&gt; CVE-2026-150117은 경로 기반 라우팅을 쓰는 Docker Proxy에서 익명 접근이 켜져 있고 익명 사용자에게 읽기 권한이 있을 때 문제가 됩니다. 내부 이미지를 직접 올리는 Hosted만 운영하면 이 공지의 조건에 해당하지 않습니다. Proxy를 사용한다면 익명 접근과 읽기 권한을 함께 점검하세요.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Terraform, CocoaPods 등도 실제 사용 여부에 따라 노출 범위가 달라집니다. &lt;a href=&quot;https://help.sonatype.com/en/sonatype-nexus-repository-3-99-0-release-notes.html&quot;&gt;3.99.2&lt;/a&gt;로 올리면 위 문제는 해결되지만 외부 통신이 전면 차단된 환경에서는 필수 보고 문제도 별도로 해결해야 합니다.&lt;/p&gt;
+
+&lt;h3 id=&quot;zot-v2124에서-수정된-문제&quot;&gt;zot v2.1.24에서 수정된 문제&lt;/h3&gt;
+
+&lt;p&gt;&lt;a href=&quot;https://github.com/project-zot/zot/security/advisories&quot;&gt;zot 공식 보안 공지&lt;/a&gt; 36건 중 11건이 v2.1.24를 수정 버전으로 명시했습니다. 웹 UI와 검색을 켜는 환경에서는 다음 항목을 먼저 살펴볼 만합니다.&lt;/p&gt;
+
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;수정된 문제&lt;/th&gt;
+      &lt;th&gt;운영자가 확인할 내용&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;a href=&quot;https://github.com/project-zot/zot/security/advisories/GHSA-pf3p-xjp2-533h&quot;&gt;세션 쿠키가 로그에 기록됨&lt;/a&gt;&lt;/td&gt;
+      &lt;td&gt;이전 버전의 로그와 백업에 접근할 수 있는 사람을 점검합니다.&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;a href=&quot;https://github.com/project-zot/zot/security/advisories/GHSA-222h-h576-425g&quot;&gt;GraphQL 검색의 읽기 제한 우회&lt;/a&gt;&lt;/td&gt;
+      &lt;td&gt;제한된 계정으로 검색할 때 비공개 저장소 정보가 보이는지 점검합니다.&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;a href=&quot;https://github.com/project-zot/zot/security/advisories/GHSA-mx26-9gpq-v99x&quot;&gt;그룹 권한 회수가 기존 API 키에 미반영&lt;/a&gt;&lt;/td&gt;
+      &lt;td&gt;API 키를 사용한다면 권한 변경 후 기존 키도 확인합니다.&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;a href=&quot;https://github.com/project-zot/zot/security/advisories/GHSA-273m-fcp3-wv39&quot;&gt;Bearer 토큰의 대상 서비스 검증 누락&lt;/a&gt;&lt;/td&gt;
+      &lt;td&gt;외부 토큰 인증을 쓰는 구성에 해당합니다.&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;두 최신판에서 이번에 확인한 공지 중 미수정 항목은 찾지 못했습니다. 제품별 공지 수는 집계 범위가 다르므로 숫자로 안전성을 비교할 수 없습니다. 이번 확인은 공개 공지 기준이며 바이너리의 의존성과 웹 UI 라이브러리까지 검사하지는 않았습니다.&lt;/p&gt;
+
+&lt;p&gt;실제 설치 과정은 &lt;a href=&quot;/zot-offline-systemd-docker/&quot;&gt;일반 계정으로 zot Full 설치하기&lt;/a&gt;에 정리했습니다. 8081 포트에서 HTTPS와 htpasswd를 설정하고 배포 계정이 이미지를 올리지 못하는지까지 확인합니다.&lt;/p&gt;
 
 &lt;h2 id=&quot;docker-이미지-저장소라면-harbor와-zot&quot;&gt;Docker 이미지 저장소라면 Harbor와 zot&lt;/h2&gt;
 
@@ -124,6 +282,8 @@
 &lt;p&gt;&lt;em&gt;2026년 12월 22일 공개 문서 기준으로 정리했습니다. 유예 기간은 실제 차단 실험 결과가 아닌 Sonatype의 명시 조건입니다.&lt;/em&gt;&lt;/p&gt;</content><author><name></name></author><category term="docker" /><category term="nexus" /><category term="harbor" /><category term="zot" /><category term="offline" /><summary type="html">Docker 이미지 업로드가 한 달 뒤에도 될까? Nexus의 필수 텔레메트리와 읽기 전용 전환 조건을 확인하고 폐쇄망용 레지스트리를 골라 봤습니다.</summary></entry><entry><title type="html">폐쇄망에서 zot Full 설치하기 — 일반 계정으로 Web UI, htpasswd, systemd와 Docker 설정하기</title><link href="https://lahuman.github.io/zot-offline-systemd-docker/" rel="alternate" type="text/html" title="폐쇄망에서 zot Full 설치하기 — 일반 계정으로 Web UI, htpasswd, systemd와 Docker 설정하기" /><published>2026-12-22T00:00:00+09:00</published><updated>2026-12-22T00:00:00+09:00</updated><id>https://lahuman.github.io/zot-offline-systemd-docker</id><content type="html" xml:base="https://lahuman.github.io/zot-offline-systemd-docker/">&lt;p&gt;&lt;a href=&quot;/nexus-telemetry-harbor-zot/&quot;&gt;지난 글에서 Nexus CE의 텔레메트리와 Harbor, zot을 비교했습니다.&lt;/a&gt; 이번에는 폐쇄망에서 빌드 서버가 올린 이미지를 웹에서 찾고, 배포 서버가 같은 이미지를 내려받는 과정까지 구성해 봅니다.&lt;/p&gt;
 
 &lt;p&gt;&lt;strong&gt;완성 후 접속 주소는 &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;https://registry.example.internal:8081&lt;/code&gt;입니다.&lt;/strong&gt; 리눅스 일반 계정으로 설치하고 설정, 인증서, 이미지 데이터를 모두 &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;$HOME/zot&lt;/code&gt; 아래에 둡니다. 서버 관리자는 리눅스 계정을, 개발자와 배포 서버는 별도의 레지스트리 ID를 사용합니다.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&quot;/nexus-telemetry-harbor-zot/#security-comparison&quot;&gt;Nexus CE 3.96.7·3.99.2와 zot v2.1.24의 취약점 비교&lt;/a&gt;에서 이 글에 사용한 버전의 보안 수정 내역과 업그레이드 전 확인할 항목을 볼 수 있습니다.&lt;/p&gt;
 
 &lt;h2 id=&quot;zot의-장점&quot;&gt;zot의 장점&lt;/h2&gt;
 
