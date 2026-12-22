@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.9.0">Jekyll</generator><link href="https://lahuman.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://lahuman.github.io/" rel="alternate" type="text/html" /><updated>2026-12-22T15:57:55+09:00</updated><id>https://lahuman.github.io/feed.xml</id><title type="html">lahuman</title><subtitle>열심히 사는 아저씨</subtitle><entry><title type="html">폐쇄망에서 Nexus Repository CE를 써도 될까? OSS 전환 배경과 Harbor, zot 비교</title><link href="https://lahuman.github.io/nexus-telemetry-harbor-zot/" rel="alternate" type="text/html" title="폐쇄망에서 Nexus Repository CE를 써도 될까? OSS 전환 배경과 Harbor, zot 비교" /><published>2026-12-22T00:00:00+09:00</published><updated>2026-12-22T00:00:00+09:00</updated><id>https://lahuman.github.io/nexus-telemetry-harbor-zot</id><content type="html" xml:base="https://lahuman.github.io/nexus-telemetry-harbor-zot/">&lt;p&gt;폐쇄망에 Docker 이미지를 올리고 관리할 저장소가 필요했습니다. Maven 저장소로 익숙한 Nexus가 먼저 떠올랐습니다. 그런데 &lt;a href=&quot;https://help.sonatype.com/en/nexus-repository-telemetry.html&quot;&gt;Sonatype의 텔레메트리 문서&lt;/a&gt;를 읽다가 설치 테스트에 한 가지 질문을 더하게 됐습니다.&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.9.0">Jekyll</generator><link href="https://lahuman.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://lahuman.github.io/" rel="alternate" type="text/html" /><updated>2026-12-22T16:06:16+09:00</updated><id>https://lahuman.github.io/feed.xml</id><title type="html">lahuman</title><subtitle>열심히 사는 아저씨</subtitle><entry><title type="html">폐쇄망에서 Nexus Repository CE를 써도 될까? OSS 전환 배경과 Harbor, zot 비교</title><link href="https://lahuman.github.io/nexus-telemetry-harbor-zot/" rel="alternate" type="text/html" title="폐쇄망에서 Nexus Repository CE를 써도 될까? OSS 전환 배경과 Harbor, zot 비교" /><published>2026-12-22T00:00:00+09:00</published><updated>2026-12-22T00:00:00+09:00</updated><id>https://lahuman.github.io/nexus-telemetry-harbor-zot</id><content type="html" xml:base="https://lahuman.github.io/nexus-telemetry-harbor-zot/">&lt;p&gt;폐쇄망에 Docker 이미지를 올리고 관리할 저장소가 필요했습니다. Maven 저장소로 익숙한 Nexus가 먼저 떠올랐습니다. 그런데 &lt;a href=&quot;https://help.sonatype.com/en/nexus-repository-telemetry.html&quot;&gt;Sonatype의 텔레메트리 문서&lt;/a&gt;를 읽다가 설치 테스트에 한 가지 질문을 더하게 됐습니다.&lt;/p&gt;
 
 &lt;p&gt;&lt;strong&gt;오늘 성공한 &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;docker push&lt;/code&gt;가 한 달 뒤 긴급 패치 때도 성공할까?&lt;/strong&gt;&lt;/p&gt;
 
@@ -121,7 +121,238 @@
 
 &lt;p&gt;폐쇄망 저장소를 고를 때 제가 가장 먼저 확인할 항목은 이제 오프라인 설치 파일의 유무와 함께, &lt;strong&gt;외부 연결 없이도 다음 긴급 패치를 올리고 이전 버전으로 돌아갈 수 있는가&lt;/strong&gt;입니다.&lt;/p&gt;
 
-&lt;p&gt;&lt;em&gt;2026년 12월 22일 공개 문서 기준으로 정리했습니다. 유예 기간은 실제 차단 실험 결과가 아닌 Sonatype의 명시 조건입니다.&lt;/em&gt;&lt;/p&gt;</content><author><name></name></author><category term="docker" /><category term="nexus" /><category term="harbor" /><category term="zot" /><category term="offline" /><summary type="html">Docker 이미지 업로드가 한 달 뒤에도 될까? Nexus의 필수 텔레메트리와 읽기 전용 전환 조건을 확인하고 폐쇄망용 레지스트리를 골라 봤습니다.</summary></entry><entry><title type="html">CVE 데일리에서 개인정보 유출 소식과 서버 보안 패치 확인하기</title><link href="https://lahuman.github.io/cve-daily-development/" rel="alternate" type="text/html" title="CVE 데일리에서 개인정보 유출 소식과 서버 보안 패치 확인하기" /><published>2026-12-20T00:00:00+09:00</published><updated>2026-12-20T00:00:00+09:00</updated><id>https://lahuman.github.io/cve-daily-development</id><content type="html" xml:base="https://lahuman.github.io/cve-daily-development/">&lt;p&gt;개인정보 유출 기사를 보면 먼저 회사 이름부터 찾게 됩니다. 내가 가입한 곳이라면 그다음엔 &lt;strong&gt;무슨 정보가 유출됐고, 지금 내가 할 일은 무엇인지&lt;/strong&gt; 궁금해집니다.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;2026년 12월 22일 공개 문서 기준으로 정리했습니다. 유예 기간은 실제 차단 실험 결과가 아닌 Sonatype의 명시 조건입니다.&lt;/em&gt;&lt;/p&gt;</content><author><name></name></author><category term="docker" /><category term="nexus" /><category term="harbor" /><category term="zot" /><category term="offline" /><summary type="html">Docker 이미지 업로드가 한 달 뒤에도 될까? Nexus의 필수 텔레메트리와 읽기 전용 전환 조건을 확인하고 폐쇄망용 레지스트리를 골라 봤습니다.</summary></entry><entry><title type="html">폐쇄망 Docker 레지스트리 구축하기 — zot 바이너리 설치부터 systemd, push와 pull까지</title><link href="https://lahuman.github.io/zot-offline-systemd-docker/" rel="alternate" type="text/html" title="폐쇄망 Docker 레지스트리 구축하기 — zot 바이너리 설치부터 systemd, push와 pull까지" /><published>2026-12-22T00:00:00+09:00</published><updated>2026-12-22T00:00:00+09:00</updated><id>https://lahuman.github.io/zot-offline-systemd-docker</id><content type="html" xml:base="https://lahuman.github.io/zot-offline-systemd-docker/">&lt;p&gt;&lt;a href=&quot;/nexus-telemetry-harbor-zot/&quot;&gt;지난 글에서 Nexus CE의 텔레메트리와 Harbor, zot을 비교했습니다.&lt;/a&gt; 이번에는 서버 한 대에 이미지 저장소를 만들어 봅니다. 목표는 두 가지입니다. 빌드 서버는 새 이미지를 올릴 수 있고, 운영 서버는 이미지를 내려받을 수만 있어야 합니다.&lt;/p&gt;
+
+&lt;h2 id=&quot;zot의-장점&quot;&gt;zot의 장점&lt;/h2&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;레지스트리 서버에 Docker가 없어도 됩니다.&lt;/strong&gt; 실행 파일을 반입해 systemd로 시작합니다. 레지스트리를 설치하려고 또 다른 레지스트리에서 이미지를 받을 필요가 없습니다.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;기본 구성에서 관리할 서비스가 적습니다.&lt;/strong&gt; 로컬 디스크에 저장하고 별도 DB 서버 없이 동작합니다. 기존 리눅스 운영 절차대로 journalctl로 로그를 볼 수 있습니다.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;저장소 경로별로 권한을 나눌 수 있습니다.&lt;/strong&gt; 아래 예제는 team 아래에서만 빌드 계정에 쓰기를 허용합니다. 외부 인증 서비스 없이도 구성할 수 있습니다.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id=&quot;zot의-단점과-선택-기준&quot;&gt;zot의 단점과 선택 기준&lt;/h2&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;minimal에는 웹 UI와 취약점 스캔 등 확장 기능이 빠집니다.&lt;/strong&gt; 이미지 목록을 브라우저에서 찾으려면 full 빌드와 확장 설정을 검토해야 합니다. 폐쇄망에서 스캔하려면 취약점 DB 갱신도 별도 과제입니다.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;로컬 계정이 늘수록 관리 작업이 많아집니다.&lt;/strong&gt; 이 구성에서는 입사·퇴사 때 암호 파일과 권한 설정을 직접 관리합니다. 여러 팀이 화면에서 프로젝트와 로봇 계정을 직접 관리해야 한다면 Harbor를 먼저 검토하겠습니다.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;서버 한 대가 멈추면 새 배포도 멈출 수 있습니다.&lt;/strong&gt; 단일 서버 구성의 한계입니다. 디스크 용량 감시, 백업, 복구 훈련은 운영자가 맡습니다.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Maven이나 npm 저장소까지 대체할 수 없습니다.&lt;/strong&gt; 이번 글의 범위는 Docker/OCI 이미지입니다.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id=&quot;1-반입-전에-준비할-것&quot;&gt;1. 반입 전에 준비할 것&lt;/h2&gt;
+
+&lt;p&gt;예제는 RHEL 8 계열 x86_64 서버와 일반 Linux Docker Engine 클라이언트 두 대를 가정합니다. 서버 관리 명령은 root로, Docker 명령은 Docker 사용 권한이 있는 계정으로 실행합니다.&lt;/p&gt;
+
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;위치&lt;/th&gt;
+      &lt;th&gt;준비물&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;레지스트리&lt;/td&gt;
+      &lt;td&gt;내부 DNS 이름 registry.example.internal, TCP 5000, systemd, htpasswd(RHEL의 httpd-tools)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;서버 인증서&lt;/td&gt;
+      &lt;td&gt;위 DNS 이름이 SAN에 포함된 PEM 인증서 체인 server.crt와 짝이 맞는 개인키 server.key&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;빌드·배포 서버&lt;/td&gt;
+      &lt;td&gt;Docker Engine과 사내 CA 인증서 ca.crt&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;외부 작업 PC&lt;/td&gt;
+      &lt;td&gt;curl, sha256sum, 테스트 이미지 반입용 Docker&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;실제 사내 DNS 이름으로 예제 전체를 바꿉니다. 내부 DNS가 없다면 두 클라이언트의 &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;/etc/hosts&lt;/code&gt;에 서버 IP와 이름을 등록합니다. 5000번 포트는 허용된 내부 클라이언트에서만 접근하도록 제한합니다. 서버 개인키는 레지스트리에만 보관합니다.&lt;/p&gt;
+
+&lt;h3 id=&quot;인터넷이-되는-pc에서-다운로드&quot;&gt;인터넷이 되는 PC에서 다운로드&lt;/h3&gt;
+
+&lt;p&gt;&lt;a href=&quot;https://github.com/project-zot/zot/releases/tag/v2.1.24&quot;&gt;공식 릴리스 v2.1.24&lt;/a&gt;를 예로 들겠습니다. 대상 서버에서 &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;uname -m&lt;/code&gt;이 aarch64라면 아래 amd64를 arm64로 변경합니다.&lt;/p&gt;
+
+&lt;div class=&quot;language-bash highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;nb&quot;&gt;set&lt;/span&gt; &lt;span class=&quot;nt&quot;&gt;-e&lt;/span&gt;
+&lt;span class=&quot;nv&quot;&gt;BASE&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;https://github.com/project-zot/zot/releases/download/v2.1.24
+&lt;span class=&quot;nv&quot;&gt;BIN&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;zot-linux-amd64-minimal
+curl &lt;span class=&quot;nt&quot;&gt;-fSLO&lt;/span&gt; &lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt;$BASE&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;/&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt;$BIN&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt;
+curl &lt;span class=&quot;nt&quot;&gt;-fSLO&lt;/span&gt; &lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt;$BASE&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;/checksums.sha256.txt&quot;&lt;/span&gt;
+&lt;span class=&quot;nb&quot;&gt;awk&lt;/span&gt; &lt;span class=&quot;nt&quot;&gt;-v&lt;/span&gt; &lt;span class=&quot;nv&quot;&gt;f&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt;$BIN&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt; &lt;span class=&quot;s1&quot;&gt;&apos;$2 == &quot;*&quot;f || $2 == f&apos;&lt;/span&gt; checksums.sha256.txt &lt;span class=&quot;o&quot;&gt;&amp;gt;&lt;/span&gt; zot.sha256
+&lt;span class=&quot;nb&quot;&gt;sha256sum&lt;/span&gt; &lt;span class=&quot;nt&quot;&gt;-c&lt;/span&gt; zot.sha256
+
+docker pull &lt;span class=&quot;nt&quot;&gt;--platform&lt;/span&gt; linux/amd64 alpine:3.22
+docker save &lt;span class=&quot;nt&quot;&gt;-o&lt;/span&gt; alpine.tar alpine:3.22
+&lt;span class=&quot;nb&quot;&gt;sha256sum &lt;/span&gt;alpine.tar &lt;span class=&quot;o&quot;&gt;&amp;gt;&lt;/span&gt; alpine.tar.sha256
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+
+&lt;p&gt;바이너리와 zot.sha256은 레지스트리 서버에, alpine.tar와 alpine.tar.sha256은 빌드 서버에 반입합니다. 테스트 이미지의 플랫폼은 실행할 서버에 맞춥니다. 이미 내부에서 빌드한 이미지가 있다면 Alpine 반입은 생략해도 됩니다. 체크섬은 전송 중 손상을 검출하므로 신뢰할 수 있는 경로로 원본 값을 확보하세요.&lt;/p&gt;
+
+&lt;h2 id=&quot;2-레지스트리-서버에-설치&quot;&gt;2. 레지스트리 서버에 설치&lt;/h2&gt;
+
+&lt;p&gt;신규 설치 기준입니다. 반입한 파일이 있는 디렉터리에서 실행합니다. htpasswd가 없다면 사내 RPM 저장소에서 &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;dnf install httpd-tools&lt;/code&gt;로 준비합니다.&lt;/p&gt;
+
+&lt;div class=&quot;language-bash highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;nb&quot;&gt;sha256sum&lt;/span&gt; &lt;span class=&quot;nt&quot;&gt;-c&lt;/span&gt; zot.sha256 &lt;span class=&quot;o&quot;&gt;||&lt;/span&gt; &lt;span class=&quot;nb&quot;&gt;exit &lt;/span&gt;1
+useradd &lt;span class=&quot;nt&quot;&gt;--system&lt;/span&gt; &lt;span class=&quot;nt&quot;&gt;--user-group&lt;/span&gt; &lt;span class=&quot;nt&quot;&gt;--home-dir&lt;/span&gt; /var/lib/zot &lt;span class=&quot;nt&quot;&gt;--no-create-home&lt;/span&gt; &lt;span class=&quot;nt&quot;&gt;--shell&lt;/span&gt; /sbin/nologin zot
+&lt;span class=&quot;nb&quot;&gt;install&lt;/span&gt; &lt;span class=&quot;nt&quot;&gt;-m&lt;/span&gt; 0755 zot-linux-amd64-minimal /usr/local/bin/zot
+&lt;span class=&quot;nb&quot;&gt;install&lt;/span&gt; &lt;span class=&quot;nt&quot;&gt;-d&lt;/span&gt; &lt;span class=&quot;nt&quot;&gt;-o&lt;/span&gt; zot &lt;span class=&quot;nt&quot;&gt;-g&lt;/span&gt; zot &lt;span class=&quot;nt&quot;&gt;-m&lt;/span&gt; 0750 /var/lib/zot
+&lt;span class=&quot;nb&quot;&gt;install&lt;/span&gt; &lt;span class=&quot;nt&quot;&gt;-d&lt;/span&gt; &lt;span class=&quot;nt&quot;&gt;-o&lt;/span&gt; root &lt;span class=&quot;nt&quot;&gt;-g&lt;/span&gt; zot &lt;span class=&quot;nt&quot;&gt;-m&lt;/span&gt; 0750 /etc/zot
+&lt;span class=&quot;nb&quot;&gt;install&lt;/span&gt; &lt;span class=&quot;nt&quot;&gt;-o&lt;/span&gt; root &lt;span class=&quot;nt&quot;&gt;-g&lt;/span&gt; zot &lt;span class=&quot;nt&quot;&gt;-m&lt;/span&gt; 0640 server.crt server.key /etc/zot/
+/usr/local/bin/zot &lt;span class=&quot;nt&quot;&gt;--version&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+
+&lt;p&gt;다음 명령은 암호를 대화식으로 입력받습니다. &lt;strong&gt;기존 암호 파일에 -c를 쓰면 다른 계정이 지워집니다.&lt;/strong&gt; 처음에만 파일을 만들고 이후에는 계정별로 추가합니다.&lt;/p&gt;
+
+&lt;div class=&quot;language-bash highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;nb&quot;&gt;umask &lt;/span&gt;027
+&lt;span class=&quot;nb&quot;&gt;test&lt;/span&gt; &lt;span class=&quot;nt&quot;&gt;-e&lt;/span&gt; /etc/zot/htpasswd &lt;span class=&quot;o&quot;&gt;||&lt;/span&gt; &lt;span class=&quot;nb&quot;&gt;touch&lt;/span&gt; /etc/zot/htpasswd
+htpasswd &lt;span class=&quot;nt&quot;&gt;-B&lt;/span&gt; /etc/zot/htpasswd builder
+htpasswd &lt;span class=&quot;nt&quot;&gt;-B&lt;/span&gt; /etc/zot/htpasswd deploy
+&lt;span class=&quot;nb&quot;&gt;chown &lt;/span&gt;root:zot /etc/zot/htpasswd
+&lt;span class=&quot;nb&quot;&gt;chmod &lt;/span&gt;0640 /etc/zot/htpasswd
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+
+&lt;h2 id=&quot;3-https와-접근-권한-설정&quot;&gt;3. HTTPS와 접근 권한 설정&lt;/h2&gt;
+
+&lt;p&gt;아래 내용을 &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;/etc/zot/config.json&lt;/code&gt;에 저장합니다. team/app과 team/alpine은 정책 대상입니다. 이미지 이름에서 team을 빼면 예제 권한이 적용되지 않습니다.&lt;/p&gt;
+
+&lt;div class=&quot;language-json highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+  &lt;/span&gt;&lt;span class=&quot;nl&quot;&gt;&quot;storage&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;&lt;span class=&quot;nl&quot;&gt;&quot;rootDirectory&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;/var/lib/zot&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;},&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+  &lt;/span&gt;&lt;span class=&quot;nl&quot;&gt;&quot;http&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+    &lt;/span&gt;&lt;span class=&quot;nl&quot;&gt;&quot;address&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;0.0.0.0&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+    &lt;/span&gt;&lt;span class=&quot;nl&quot;&gt;&quot;port&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;5000&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+    &lt;/span&gt;&lt;span class=&quot;nl&quot;&gt;&quot;tls&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;&lt;span class=&quot;nl&quot;&gt;&quot;cert&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;/etc/zot/server.crt&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;nl&quot;&gt;&quot;key&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;/etc/zot/server.key&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;},&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+    &lt;/span&gt;&lt;span class=&quot;nl&quot;&gt;&quot;auth&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;&lt;span class=&quot;nl&quot;&gt;&quot;htpasswd&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;&lt;span class=&quot;nl&quot;&gt;&quot;path&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;/etc/zot/htpasswd&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;}},&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+    &lt;/span&gt;&lt;span class=&quot;nl&quot;&gt;&quot;accessControl&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+      &lt;/span&gt;&lt;span class=&quot;nl&quot;&gt;&quot;repositories&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+        &lt;/span&gt;&lt;span class=&quot;nl&quot;&gt;&quot;team/**&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+          &lt;/span&gt;&lt;span class=&quot;nl&quot;&gt;&quot;policies&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;p&quot;&gt;[&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+            &lt;/span&gt;&lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;&lt;span class=&quot;nl&quot;&gt;&quot;users&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;p&quot;&gt;[&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;builder&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;],&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;nl&quot;&gt;&quot;actions&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;p&quot;&gt;[&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;read&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;create&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;update&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;]},&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+            &lt;/span&gt;&lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;&lt;span class=&quot;nl&quot;&gt;&quot;users&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;p&quot;&gt;[&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;deploy&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;],&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;nl&quot;&gt;&quot;actions&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;p&quot;&gt;[&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;read&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;]}&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+          &lt;/span&gt;&lt;span class=&quot;p&quot;&gt;]&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+        &lt;/span&gt;&lt;span class=&quot;p&quot;&gt;}&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+      &lt;/span&gt;&lt;span class=&quot;p&quot;&gt;}&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+    &lt;/span&gt;&lt;span class=&quot;p&quot;&gt;}&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+  &lt;/span&gt;&lt;span class=&quot;p&quot;&gt;},&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+  &lt;/span&gt;&lt;span class=&quot;nl&quot;&gt;&quot;log&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;&lt;span class=&quot;nl&quot;&gt;&quot;level&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;info&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;}&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;}&lt;/span&gt;&lt;span class=&quot;w&quot;&gt;
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+
+&lt;p&gt;builder는 기존 태그까지 갱신할 수 있습니다. 배포할 버전을 고정하려면 뒤에서 설명하는 다이제스트를 사용합니다. 두 계정 모두 삭제 권한은 주지 않았습니다.&lt;/p&gt;
+
+&lt;div class=&quot;language-bash highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;nb&quot;&gt;chown &lt;/span&gt;root:zot /etc/zot/config.json
+&lt;span class=&quot;nb&quot;&gt;chmod &lt;/span&gt;0640 /etc/zot/config.json
+runuser &lt;span class=&quot;nt&quot;&gt;-u&lt;/span&gt; zot &lt;span class=&quot;nt&quot;&gt;--&lt;/span&gt; /usr/local/bin/zot verify /etc/zot/config.json
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+
+&lt;h2 id=&quot;4-systemd에-등록하고-시작하기&quot;&gt;4. systemd에 등록하고 시작하기&lt;/h2&gt;
+
+&lt;p&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;/etc/systemd/system/zot.service&lt;/code&gt; 파일을 만듭니다.&lt;/p&gt;
+
+&lt;div class=&quot;language-ini highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;nn&quot;&gt;[Unit]&lt;/span&gt;
+&lt;span class=&quot;py&quot;&gt;Description&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;zot OCI Registry&lt;/span&gt;
+&lt;span class=&quot;py&quot;&gt;After&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;network.target&lt;/span&gt;
+&lt;span class=&quot;py&quot;&gt;RequiresMountsFor&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;/var/lib/zot&lt;/span&gt;
+
+&lt;span class=&quot;nn&quot;&gt;[Service]&lt;/span&gt;
+&lt;span class=&quot;py&quot;&gt;Type&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;simple&lt;/span&gt;
+&lt;span class=&quot;py&quot;&gt;User&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;zot&lt;/span&gt;
+&lt;span class=&quot;py&quot;&gt;Group&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;zot&lt;/span&gt;
+&lt;span class=&quot;py&quot;&gt;WorkingDirectory&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;/var/lib/zot&lt;/span&gt;
+&lt;span class=&quot;py&quot;&gt;ExecStartPre&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;/usr/local/bin/zot verify /etc/zot/config.json&lt;/span&gt;
+&lt;span class=&quot;py&quot;&gt;ExecStart&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;/usr/local/bin/zot serve /etc/zot/config.json&lt;/span&gt;
+&lt;span class=&quot;py&quot;&gt;Restart&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;on-failure&lt;/span&gt;
+&lt;span class=&quot;py&quot;&gt;RestartSec&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;5&lt;/span&gt;
+&lt;span class=&quot;py&quot;&gt;NoNewPrivileges&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;true&lt;/span&gt;
+&lt;span class=&quot;py&quot;&gt;PrivateTmp&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;true&lt;/span&gt;
+&lt;span class=&quot;py&quot;&gt;ProtectSystem&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;strict&lt;/span&gt;
+&lt;span class=&quot;py&quot;&gt;ReadWritePaths&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;/var/lib/zot&lt;/span&gt;
+
+&lt;span class=&quot;nn&quot;&gt;[Install]&lt;/span&gt;
+&lt;span class=&quot;py&quot;&gt;WantedBy&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;multi-user.target&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+
+&lt;div class=&quot;language-bash highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;nb&quot;&gt;chmod &lt;/span&gt;0644 /etc/systemd/system/zot.service
+systemctl daemon-reload
+systemctl &lt;span class=&quot;nb&quot;&gt;enable&lt;/span&gt; &lt;span class=&quot;nt&quot;&gt;--now&lt;/span&gt; zot
+systemctl is-enabled zot
+systemctl is-active zot
+journalctl &lt;span class=&quot;nt&quot;&gt;-u&lt;/span&gt; zot &lt;span class=&quot;nt&quot;&gt;-n&lt;/span&gt; 30 &lt;span class=&quot;nt&quot;&gt;--no-pager&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+
+&lt;p&gt;각각 enabled와 active를 확인합니다. 저장 경로를 바꾼다면 JSON뿐 아니라 유닛의 마운트 경로, 작업 디렉터리, 쓰기 허용 경로와 실제 소유권까지 맞춰야 합니다.&lt;/p&gt;
+
+&lt;h2 id=&quot;5-두-docker-호스트가-사내-ca를-신뢰하도록-설정&quot;&gt;5. 두 Docker 호스트가 사내 CA를 신뢰하도록 설정&lt;/h2&gt;
+
+&lt;p&gt;빌드 서버와 배포 서버 &lt;strong&gt;양쪽&lt;/strong&gt;에서 실행합니다. Docker 데몬이 동작하는 호스트에 설치해야 합니다. 디렉터리 이름에 포트까지 포함하세요.&lt;/p&gt;
+
+&lt;div class=&quot;language-bash highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;nv&quot;&gt;REG&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;registry.example.internal:5000
+&lt;span class=&quot;nb&quot;&gt;sudo install&lt;/span&gt; &lt;span class=&quot;nt&quot;&gt;-d&lt;/span&gt; &lt;span class=&quot;nt&quot;&gt;-m&lt;/span&gt; 0755 &lt;span class=&quot;s2&quot;&gt;&quot;/etc/docker/certs.d/&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt;$REG&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt;
+&lt;span class=&quot;nb&quot;&gt;sudo install&lt;/span&gt; &lt;span class=&quot;nt&quot;&gt;-m&lt;/span&gt; 0644 ca.crt &lt;span class=&quot;s2&quot;&gt;&quot;/etc/docker/certs.d/&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt;$REG&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;/ca.crt&quot;&lt;/span&gt;
+curl &lt;span class=&quot;nt&quot;&gt;--cacert&lt;/span&gt; ca.crt &lt;span class=&quot;nt&quot;&gt;-i&lt;/span&gt; &lt;span class=&quot;s2&quot;&gt;&quot;https://&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt;$REG&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;/v2/&quot;&lt;/span&gt;
+curl &lt;span class=&quot;nt&quot;&gt;--cacert&lt;/span&gt; ca.crt &lt;span class=&quot;nt&quot;&gt;-i&lt;/span&gt; &lt;span class=&quot;nt&quot;&gt;-u&lt;/span&gt; deploy &lt;span class=&quot;s2&quot;&gt;&quot;https://&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt;$REG&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;/v2/&quot;&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+
+&lt;p&gt;첫 요청은 인증 정보가 없어 401, 두 번째는 올바른 암호 입력 후 200을 기대합니다. 인증서 오류가 뜨면 CA 체인과 SAN, 서버 시각을 확인합니다. 인증서 검증을 끌 필요는 없습니다.&lt;/p&gt;
+
+&lt;h2 id=&quot;6-빌드-서버에서-push&quot;&gt;6. 빌드 서버에서 push&lt;/h2&gt;
+
+&lt;div class=&quot;language-bash highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;nv&quot;&gt;REG&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;registry.example.internal:5000
+&lt;span class=&quot;nv&quot;&gt;IMAGE&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt;$REG&lt;/span&gt;/team/alpine:3.22
+&lt;span class=&quot;nb&quot;&gt;sha256sum&lt;/span&gt; &lt;span class=&quot;nt&quot;&gt;-c&lt;/span&gt; alpine.tar.sha256 &lt;span class=&quot;o&quot;&gt;||&lt;/span&gt; &lt;span class=&quot;nb&quot;&gt;exit &lt;/span&gt;1
+docker load &lt;span class=&quot;nt&quot;&gt;-i&lt;/span&gt; alpine.tar
+docker login &lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt;$REG&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt; &lt;span class=&quot;nt&quot;&gt;-u&lt;/span&gt; builder
+docker tag alpine:3.22 &lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt;$IMAGE&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt;
+docker push &lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt;$IMAGE&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt;
+docker &lt;span class=&quot;nb&quot;&gt;logout&lt;/span&gt; &lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt;$REG&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+
+&lt;p&gt;push 마지막 줄의 &lt;strong&gt;digest: sha256:…&lt;/strong&gt; 값을 기록합니다. 앞에서 계산한 tar 파일의 체크섬과는 다른 값입니다. tar 체크섬은 반입 파일을, 여기서 출력한 다이제스트는 레지스트리에 등록된 매니페스트를 식별합니다.&lt;/p&gt;
+
+&lt;h2 id=&quot;7-배포-서버에서-pull하고-쓰기-차단-확인&quot;&gt;7. 배포 서버에서 pull하고 쓰기 차단 확인&lt;/h2&gt;
+
+&lt;p&gt;로컬 캐시가 없는 별도 배포 서버에서 확인합니다.&lt;/p&gt;
+
+&lt;div class=&quot;language-bash highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;nv&quot;&gt;REG&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;registry.example.internal:5000
+&lt;span class=&quot;nv&quot;&gt;IMAGE&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt;$REG&lt;/span&gt;/team/alpine:3.22
+docker login &lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt;$REG&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt; &lt;span class=&quot;nt&quot;&gt;-u&lt;/span&gt; deploy
+docker pull &lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt;$IMAGE&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt;
+docker image &lt;span class=&quot;nb&quot;&gt;ls&lt;/span&gt; &lt;span class=&quot;nt&quot;&gt;--digests&lt;/span&gt; &lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt;$IMAGE&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt;
+docker run &lt;span class=&quot;nt&quot;&gt;--rm&lt;/span&gt; &lt;span class=&quot;nt&quot;&gt;--pull&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;never &lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt;$IMAGE&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt; &lt;span class=&quot;nb&quot;&gt;cat&lt;/span&gt; /etc/alpine-release
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+
+&lt;p&gt;pull 결과의 Digest가 빌드 서버에서 기록한 값과 같은지 확인합니다. 같은 태그가 나중에 바뀌어도 승인한 이미지로 배포하려면 다음처럼 지정합니다.&lt;/p&gt;
+
+&lt;div class=&quot;language-bash highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;nb&quot;&gt;read&lt;/span&gt; &lt;span class=&quot;nt&quot;&gt;-r&lt;/span&gt; &lt;span class=&quot;nt&quot;&gt;-p&lt;/span&gt; &lt;span class=&quot;s1&quot;&gt;&apos;push에서 기록한 sha256: 전체 값 입력 &amp;gt; &apos;&lt;/span&gt; DIGEST
+docker pull &lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt;$REG&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;/team/alpine@&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt;$DIGEST&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+
+&lt;p&gt;마지막으로 테스트 전용 태그를 만들어 배포 계정의 쓰기가 실제로 차단되는지 확인합니다.&lt;/p&gt;
+
+&lt;div class=&quot;language-bash highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;nv&quot;&gt;TEST&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt;$REG&lt;/span&gt;/team/alpine:permission-test-&lt;span class=&quot;si&quot;&gt;$(&lt;/span&gt;&lt;span class=&quot;nb&quot;&gt;date&lt;/span&gt; +%s&lt;span class=&quot;si&quot;&gt;)&lt;/span&gt;
+docker tag &lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt;$IMAGE&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt; &lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt;$TEST&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt;
+docker push &lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt;$TEST&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt;
+docker &lt;span class=&quot;nb&quot;&gt;logout&lt;/span&gt; &lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt;$REG&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+
+&lt;p&gt;여기서는 &lt;strong&gt;권한 거부가 정상&lt;/strong&gt;입니다. 연결 시간 초과나 인증서 오류는 권한 검증에 성공한 것이 아닙니다. 업로드가 성공했다면 현재 로그인 계정과 정책을 다시 확인합니다.&lt;/p&gt;
+
+&lt;h2 id=&quot;운영-전-마지막-점검&quot;&gt;운영 전 마지막 점검&lt;/h2&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;시작 실패&lt;/strong&gt;가 반복되면 journalctl에서 JSON 검증 결과, 개인키 읽기 권한, 5000번 포트 충돌을 확인합니다. SELinux 환경에서는 거부 로그도 살핍니다.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;디스크와 복구&lt;/strong&gt;를 점검합니다. 점검 시간에 쓰기를 중지하고 /var/lib/zot과 /etc/zot, 유닛 파일을 함께 백업합니다. 개인키와 암호 파일이 포함되므로 백업 접근 권한을 제한합니다. 별도 서버에서 복원한 뒤 기존 다이제스트로 pull해 봅니다.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;외부망을 차단한 채 재부팅&lt;/strong&gt;한 뒤 서비스 자동 시작과 새 태그 push, 다른 서버의 pull까지 다시 확인합니다.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&quot;직접-확인한-범위&quot;&gt;직접 확인한 범위&lt;/h3&gt;
+
+&lt;p&gt;ARM64 Linux에서 v2.1.24 minimal의 체크섬과 설정을 검증하고 임시 HTTPS 서버를 실행했습니다. 예제와 같은 권한 정책으로 team/app에 레이어 업로드 시작 요청을 보냈습니다. 잘못된 계정은 401, deploy는 403, builder는 202를 반환했습니다. 이 결과는 업로드 시작 권한을 확인한 것입니다. RHEL에서의 systemd 부팅과 Docker CLI를 이용한 전체 이미지 전송은 이 환경에서 실측하지 않았습니다.&lt;/p&gt;
+
+&lt;p&gt;참고한 문서 — &lt;a href=&quot;https://zotregistry.dev/latest/admin-guide/admin-getting-started/&quot;&gt;zot 설치&lt;/a&gt; · &lt;a href=&quot;https://zotregistry.dev/latest/articles/authn-authz/&quot;&gt;인증과 권한&lt;/a&gt; · &lt;a href=&quot;https://docs.docker.com/engine/security/certificates/&quot;&gt;Docker 사설 레지스트리 인증서&lt;/a&gt;&lt;/p&gt;</content><author><name></name></author><category term="zot" /><category term="docker" /><category term="linux" /><category term="systemd" /><category term="offline" /><summary type="html">zot minimal의 장단점을 짚고, 외부 인터넷 없이 사내 인증서와 빌드·배포 계정을 사용해 Docker 이미지를 주고받습니다.</summary></entry><entry><title type="html">CVE 데일리에서 개인정보 유출 소식과 서버 보안 패치 확인하기</title><link href="https://lahuman.github.io/cve-daily-development/" rel="alternate" type="text/html" title="CVE 데일리에서 개인정보 유출 소식과 서버 보안 패치 확인하기" /><published>2026-12-20T00:00:00+09:00</published><updated>2026-12-20T00:00:00+09:00</updated><id>https://lahuman.github.io/cve-daily-development</id><content type="html" xml:base="https://lahuman.github.io/cve-daily-development/">&lt;p&gt;개인정보 유출 기사를 보면 먼저 회사 이름부터 찾게 됩니다. 내가 가입한 곳이라면 그다음엔 &lt;strong&gt;무슨 정보가 유출됐고, 지금 내가 할 일은 무엇인지&lt;/strong&gt; 궁금해집니다.&lt;/p&gt;
 
 &lt;h2 id=&quot;내가-쓰는-서비스가-타임라인에-보인다면&quot;&gt;내가 쓰는 서비스가 타임라인에 보인다면?&lt;/h2&gt;
 
@@ -1909,352 +2140,4 @@ NVL(AVG(...), 0) -&amp;gt; AVG 결과가 NULL이면 0으로 변경
   &lt;p&gt;&lt;strong&gt;NULL인 값과 행이 없는 것은 다르다.&lt;/strong&gt;&lt;/p&gt;
 &lt;/blockquote&gt;
 
-&lt;p&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;NVL&lt;/code&gt;을 썼는데도 집계 결과가 NULL이라면, 컬럼 값만 보지 말고 먼저 조회된 행이 실제로 있는지 확인해보면 됩니다.&lt;/p&gt;</content><author><name></name></author><category term="oracle" /><category term="sql" /><category term="database" /><summary type="html">AVG 안에 NVL을 사용했는데도 NULL이 반환되는 이유를 조회 행이 있는 경우와 없는 경우로 나눠 살펴봅니다.</summary></entry><entry><title type="html">Codex 토큰을 다 썼다. 그래서 웹을 써봤습니다.</title><link href="https://lahuman.github.io/chatgpt-cokacremote/" rel="alternate" type="text/html" title="Codex 토큰을 다 썼다. 그래서 웹을 써봤습니다." /><published>2026-08-23T00:00:00+09:00</published><updated>2026-08-23T00:00:00+09:00</updated><id>https://lahuman.github.io/chatgpt-cokacremote</id><content type="html" xml:base="https://lahuman.github.io/chatgpt-cokacremote/">&lt;p&gt;요즘 Codex를 정말 많이 사용하고 있습니다.&lt;/p&gt;
-
-&lt;p&gt;코드 작성도 시키고,&lt;/p&gt;
-
-&lt;p&gt;수정도 시키고,&lt;/p&gt;
-
-&lt;p&gt;테스트도 시키고,&lt;/p&gt;
-
-&lt;p&gt;문제 생기면 다시 고쳐달라고 하고…&lt;/p&gt;
-
-&lt;p&gt;그렇게 계속 사용하다 보니 결국 토큰을 다 써버렸습니다.&lt;/p&gt;
-
-&lt;p&gt;안그래도 요즘 AI로 이것저것 만들어보고 있는데,&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;토큰까지 떨어지니 손가락만 빨고 있어야 하나…&lt;/strong&gt;&lt;/p&gt;
-
-&lt;p&gt;하고 있었습니다.&lt;/p&gt;
-
-&lt;p&gt;그러던 중 유튜브에서 우연히 영상을 하나 보게 되었습니다.&lt;/p&gt;
-
-&lt;iframe width=&quot;560&quot; height=&quot;315&quot; src=&quot;//www.youtube.com/embed/dKQQs-z_E64&quot; title=&quot;YouTube video player&quot; frameborder=&quot;0&quot; allow=&quot;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&quot; allowfullscreen=&quot;&quot;&gt;&lt;/iframe&gt;
-
-&lt;p&gt;영상을 보면서 생각했습니다.&lt;/p&gt;
-
-&lt;blockquote&gt;
-  &lt;p&gt;어?&lt;/p&gt;
-
-  &lt;p&gt;이거 새로운 기회인데?&lt;/p&gt;
-&lt;/blockquote&gt;
-
-&lt;p&gt;Codex 토큰도 없겠다.&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;웹 ChatGPT를 제대로 한번 써보자.&lt;/strong&gt;&lt;/p&gt;
-
-&lt;p&gt;그렇게 시작했습니다.&lt;/p&gt;
-
-&lt;h2 id=&quot;일단-찾아봤습니다&quot;&gt;일단 찾아봤습니다.&lt;/h2&gt;
-
-&lt;p&gt;영상을 보고 관련 내용을 조금 찾아봤습니다.&lt;/p&gt;
-
-&lt;p&gt;ChatGPT에서 개발환경을 직접 다룰 수 있는 방법도 있고 MCP라는 것도 있고 여러 가지가 있더군요.&lt;/p&gt;
-
-&lt;p&gt;그러다 &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;cokacremote&lt;/code&gt;라는 프로젝트를 보게 되었습니다.&lt;/p&gt;
-
-&lt;p&gt;&lt;a href=&quot;https://github.com/lahuman/cokacremote&quot;&gt;cokacremote&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;제가 생각하던 방향과 비슷했습니다.&lt;/p&gt;
-
-&lt;p&gt;프로젝트를 조금 살펴봤는데,&lt;/p&gt;
-
-&lt;p&gt;제가 원하는 &lt;strong&gt;Docker Desktop으로 쉽게 띄워서 사용하는 부분은 없었습니다.&lt;/strong&gt;&lt;/p&gt;
-
-&lt;p&gt;그럼…&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;만들면 되겠네요.&lt;/strong&gt;&lt;/p&gt;
-
-&lt;h2 id=&quot;docker를-붙여봤습니다&quot;&gt;Docker를 붙여봤습니다.&lt;/h2&gt;
-
-&lt;p&gt;여기부터는 ChatGPT에게 일을 시켰습니다.&lt;/p&gt;
-
-&lt;p&gt;프로젝트 전체 구조부터 확인하고,&lt;/p&gt;
-
-&lt;p&gt;Docker로 구성하려면 어떻게 하는 게 좋을지 물어보고,&lt;/p&gt;
-
-&lt;p&gt;필요한 부분을 하나씩 수정했습니다.&lt;/p&gt;
-
-&lt;p&gt;처음부터 제가 직접 코드를 작성한 것은 아닙니다.&lt;/p&gt;
-
-&lt;p&gt;그냥 계속 시켰습니다.&lt;/p&gt;
-
-&lt;blockquote&gt;
-  &lt;p&gt;이 프로젝트 구조 확인해줘.&lt;/p&gt;
-
-  &lt;p&gt;Docker Desktop에서 사용할 수 있게 만들어줘.&lt;/p&gt;
-
-  &lt;p&gt;필요한 부분 수정해줘.&lt;/p&gt;
-
-  &lt;p&gt;실제로 실행해서 확인해줘.&lt;/p&gt;
-
-  &lt;p&gt;문제가 있으면 고쳐줘.&lt;/p&gt;
-&lt;/blockquote&gt;
-
-&lt;p&gt;이런 식입니다.&lt;/p&gt;
-
-&lt;p&gt;생각보다 빠르게 진행됐습니다.&lt;/p&gt;
-
-&lt;p&gt;Dockerfile 만들고,&lt;/p&gt;
-
-&lt;p&gt;Compose 구성하고,&lt;/p&gt;
-
-&lt;p&gt;실행해보고,&lt;/p&gt;
-
-&lt;p&gt;문제가 생기면 다시 수정하고…&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;딸칵질의 연속입니다.&lt;/strong&gt;&lt;/p&gt;
-
-&lt;h2 id=&quot;그리고-pull-request까지-올렸습니다&quot;&gt;그리고 Pull Request까지 올렸습니다.&lt;/h2&gt;
-
-&lt;p&gt;그렇게 작업하다 보니 Docker 관련 부분이 어느 정도 정리가 됐습니다.&lt;/p&gt;
-
-&lt;p&gt;그래서 그냥 제 컴퓨터에서만 쓰고 끝내기보다는 원래 프로젝트에도 반영되면 좋겠다는 생각이 들었습니다.&lt;/p&gt;
-
-&lt;p&gt;그래서 Pull Request도 올렸습니다.&lt;/p&gt;
-
-&lt;p&gt;&lt;a href=&quot;https://github.com/lahuman/cokacremote/tree/docker-desktop-setup&quot;&gt;cokacremote - docker-desktop-setup&lt;/a&gt;&lt;/p&gt;
-
-&lt;p&gt;기존 프로젝트를 참고해서 제가 필요한 부분을 빠르게 추가해본 것이고,&lt;/p&gt;
-
-&lt;p&gt;지금은 실제로 제 환경에서 사용하고 있습니다.&lt;/p&gt;
-
-&lt;h2 id=&quot;제-환경은-이렇게-되어-있습니다&quot;&gt;제 환경은 이렇게 되어 있습니다.&lt;/h2&gt;
-
-&lt;p&gt;현재 제가 사용하는 구조는 생각보다 단순합니다.&lt;/p&gt;
-
-&lt;div class=&quot;mermaid&quot;&gt;
-flowchart TD;
-    A[ChatGPT] --&amp;gt; B[nginx proxy];
-    B --&amp;gt; C[Mac];
-    C --&amp;gt; D[Docker];
-    D --&amp;gt; E[cokacremote MCP];
-    E --&amp;gt; F[workspace];
-&lt;/div&gt;
-
-&lt;p&gt;ChatGPT에서 바로 제 Mac으로 들어오는 것은 아니고,&lt;/p&gt;
-
-&lt;p&gt;중간에 nginx proxy를 두고 있습니다.&lt;/p&gt;
-
-&lt;p&gt;도메인과 SSH도 여기에서 처리하고,&lt;/p&gt;
-
-&lt;p&gt;그 뒤에 있는 Mac에서 Docker를 실행합니다.&lt;/p&gt;
-
-&lt;p&gt;Docker 안에는 &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;cokacremote&lt;/code&gt;가 있고,&lt;/p&gt;
-
-&lt;p&gt;실제 작업할 프로젝트는 &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;/workspace&lt;/code&gt;에 연결해두었습니다.&lt;/p&gt;
-
-&lt;p&gt;처음에는 그냥 테스트 정도로 생각했는데,&lt;/p&gt;
-
-&lt;p&gt;지금은 실제로 잘 사용하고 있습니다.&lt;/p&gt;
-
-&lt;h2 id=&quot;실제로-해보니&quot;&gt;실제로 해보니&lt;/h2&gt;
-
-&lt;p&gt;이게 생각보다 재미있습니다.&lt;/p&gt;
-
-&lt;p&gt;예를 들어 ChatGPT에게 프로젝트를 확인해달라고 하면,&lt;/p&gt;
-
-&lt;p&gt;실제 &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;/workspace&lt;/code&gt;에 있는 프로젝트를 확인할 수 있습니다.&lt;/p&gt;
-
-&lt;p&gt;Git 상태도 확인하고,&lt;/p&gt;
-
-&lt;p&gt;파일도 확인하고,&lt;/p&gt;
-
-&lt;p&gt;코드도 읽고,&lt;/p&gt;
-
-&lt;p&gt;필요한 부분을 수정하고,&lt;/p&gt;
-
-&lt;p&gt;테스트도 실행합니다.&lt;/p&gt;
-
-&lt;p&gt;결과가 이상하면 다시 확인하고 수정합니다.&lt;/p&gt;
-
-&lt;p&gt;예전에는 제가 직접 터미널을 열어서 하던 일입니다.&lt;/p&gt;
-
-&lt;p&gt;지금은 그냥 이야기합니다.&lt;/p&gt;
-
-&lt;blockquote&gt;
-  &lt;p&gt;이 프로젝트 확인해줘.&lt;/p&gt;
-
-  &lt;p&gt;이 부분 수정해줘.&lt;/p&gt;
-
-  &lt;p&gt;테스트 돌려줘.&lt;/p&gt;
-
-  &lt;p&gt;에러가 있으면 확인해줘.&lt;/p&gt;
-&lt;/blockquote&gt;
-
-&lt;p&gt;이렇게요.&lt;/p&gt;
-
-&lt;h2 id=&quot;코드-생성도-잘-됩니다&quot;&gt;코드 생성도 잘 됩니다.&lt;/h2&gt;
-
-&lt;p&gt;처음에는 사실 이것도 반신반의했습니다.&lt;/p&gt;
-
-&lt;p&gt;AI가 코드를 만들어주는 건 이미 익숙하지만,&lt;/p&gt;
-
-&lt;p&gt;실제 제 개발환경에 들어와서 코드를 만들고 테스트까지 하는 건 조금 다른 문제니까요.&lt;/p&gt;
-
-&lt;p&gt;그런데 실제로 연결해보니 잘 됩니다.&lt;/p&gt;
-
-&lt;p&gt;코드 생성하고,&lt;/p&gt;
-
-&lt;p&gt;파일에 반영하고,&lt;/p&gt;
-
-&lt;p&gt;테스트 실행하고,&lt;/p&gt;
-
-&lt;p&gt;결과를 확인하는 것까지 이어집니다.&lt;/p&gt;
-
-&lt;p&gt;물론 모든 걸 믿고 맡기는 것은 아닙니다.&lt;/p&gt;
-
-&lt;p&gt;중간중간 제가 확인합니다.&lt;/p&gt;
-
-&lt;p&gt;잘못된 부분이 있으면 다시 이야기하고요.&lt;/p&gt;
-
-&lt;p&gt;그래도 예전처럼&lt;/p&gt;
-
-&lt;div class=&quot;mermaid&quot;&gt;
-flowchart TD;
-    A[AI] --&amp;gt; B[코드 복사];
-    B --&amp;gt; C[IDE];
-    C --&amp;gt; D[실행];
-    D --&amp;gt; E[에러 복사];
-    E --&amp;gt; A;
-&lt;/div&gt;
-
-&lt;p&gt;이렇게 왔다 갔다 하는 일이 많이 줄었습니다.&lt;/p&gt;
-
-&lt;h2 id=&quot;그래서-요즘은-웹-chatgpt를-이렇게-쓰고-있습니다&quot;&gt;그래서 요즘은 웹 ChatGPT를 이렇게 쓰고 있습니다.&lt;/h2&gt;
-
-&lt;p&gt;Codex를 쓸 때와 조금 다릅니다.&lt;/p&gt;
-
-&lt;p&gt;Codex에서는 실제 개발 작업을 많이 시켰다면,&lt;/p&gt;
-
-&lt;p&gt;웹 ChatGPT에서는 검색도 하고,&lt;/p&gt;
-
-&lt;p&gt;GitHub도 보고,&lt;/p&gt;
-
-&lt;p&gt;자료도 찾아보고,&lt;/p&gt;
-
-&lt;p&gt;프로젝트도 분석하고,&lt;/p&gt;
-
-&lt;p&gt;필요하면 실제 개발환경에 작업도 시킵니다.&lt;/p&gt;
-
-&lt;p&gt;이번 작업도 거의 그런 식으로 진행했습니다.&lt;/p&gt;
-
-&lt;p&gt;유튜브를 보고,&lt;/p&gt;
-
-&lt;p&gt;관련 프로젝트를 찾아보고,&lt;/p&gt;
-
-&lt;p&gt;GitHub 코드를 확인하고,&lt;/p&gt;
-
-&lt;p&gt;Docker로 구성하고,&lt;/p&gt;
-
-&lt;p&gt;실제로 실행해보고,&lt;/p&gt;
-
-&lt;p&gt;문제가 있으면 다시 ChatGPT에게 물어보고…&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;웹 하나만 잘 활용해도 할 수 있는 게 생각보다 많습니다.&lt;/strong&gt;&lt;/p&gt;
-
-&lt;h2 id=&quot;ai를-쓰는-방법이-조금-바뀐-것-같습니다&quot;&gt;AI를 쓰는 방법이 조금 바뀐 것 같습니다.&lt;/h2&gt;
-
-&lt;p&gt;예전에는 AI에게 주로 물어봤습니다.&lt;/p&gt;
-
-&lt;blockquote&gt;
-  &lt;p&gt;이거 어떻게 만들어요?&lt;/p&gt;
-&lt;/blockquote&gt;
-
-&lt;p&gt;그러면 답을 받고 제가 직접 했습니다.&lt;/p&gt;
-
-&lt;p&gt;요즘은 조금 달라졌습니다.&lt;/p&gt;
-
-&lt;blockquote&gt;
-  &lt;p&gt;이거 확인해봐.&lt;/p&gt;
-
-  &lt;p&gt;직접 해봐.&lt;/p&gt;
-
-  &lt;p&gt;실행해봐.&lt;/p&gt;
-
-  &lt;p&gt;테스트해봐.&lt;/p&gt;
-
-  &lt;p&gt;안되면 고쳐봐.&lt;/p&gt;
-&lt;/blockquote&gt;
-
-&lt;p&gt;이렇게 이야기합니다.&lt;/p&gt;
-
-&lt;p&gt;물론 제가 해야 할 일이 없어지는 것은 아닙니다.&lt;/p&gt;
-
-&lt;p&gt;오히려 뭘 시킬지 정하는 일이 더 중요해진 것 같습니다.&lt;/p&gt;
-
-&lt;p&gt;결과도 확인해야 하고,&lt;/p&gt;
-
-&lt;p&gt;잘못된 방향으로 가면 다시 잡아줘야 합니다.&lt;/p&gt;
-
-&lt;p&gt;그래도 반복적인 작업을 맡길 수 있다는 것은 꽤 편합니다.&lt;/p&gt;
-
-&lt;h2 id=&quot;재미있는-건-토큰을-다-써서-시작했다는-것&quot;&gt;재미있는 건 토큰을 다 써서 시작했다는 것&lt;/h2&gt;
-
-&lt;p&gt;사실 이번 작업의 시작은 별거 없었습니다.&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;Codex 토큰을 다 썼습니다.&lt;/strong&gt;&lt;/p&gt;
-
-&lt;p&gt;그래서 손가락만 빨고 있다가 유튜브 영상을 하나 봤고,&lt;/p&gt;
-
-&lt;p&gt;그걸 보면서&lt;/p&gt;
-
-&lt;blockquote&gt;
-  &lt;p&gt;“어? 웹 ChatGPT도 있잖아.”&lt;/p&gt;
-&lt;/blockquote&gt;
-
-&lt;p&gt;하고 시작했습니다.&lt;/p&gt;
-
-&lt;p&gt;그러다 프로젝트를 하나 찾아보고,&lt;/p&gt;
-
-&lt;p&gt;Docker가 없길래 붙여보고,&lt;/p&gt;
-
-&lt;p&gt;실제로 사용해보고,&lt;/p&gt;
-
-&lt;p&gt;Pull Request까지 올렸습니다.&lt;/p&gt;
-
-&lt;p&gt;그리고 지금은 제 개발환경에서 실제로 사용하고 있습니다.&lt;/p&gt;
-
-&lt;p&gt;처음부터 이런 결과를 생각하고 시작한 것은 아닙니다.&lt;/p&gt;
-
-&lt;p&gt;그냥 &lt;strong&gt;토큰이 없어서 다른 방법을 찾아본 것뿐입니다.&lt;/strong&gt;&lt;/p&gt;
-
-&lt;h2 id=&quot;해보고-나니&quot;&gt;해보고 나니&lt;/h2&gt;
-
-&lt;p&gt;요즘 AI 개발이라는 게 참 빠르게 변하는 것 같습니다.&lt;/p&gt;
-
-&lt;p&gt;얼마 전까지만 해도 AI에게 코드를 만들어달라고 하는 것만으로도 신기했는데,&lt;/p&gt;
-
-&lt;p&gt;이제는 실제 개발환경에 연결해서 일을 시킬 수 있습니다.&lt;/p&gt;
-
-&lt;p&gt;저도 아직 이것저것 해보는 단계라서 뭐가 정답인지는 모르겠습니다.&lt;/p&gt;
-
-&lt;p&gt;다만 확실한 건,&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;그냥 구경하는 것보다 직접 연결해서 써보는 게 훨씬 재미있습니다.&lt;/strong&gt;&lt;/p&gt;
-
-&lt;p&gt;이번에는 Codex 토큰이 떨어져서 시작했지만,&lt;/p&gt;
-
-&lt;p&gt;결과적으로는 새로운 방법 하나를 알게 된 것 같습니다.&lt;/p&gt;
-
-&lt;p&gt;일단 지금 제 환경에서는&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;ChatGPT → nginx proxy → Mac → Docker → cokacremote MCP&lt;/strong&gt;&lt;/p&gt;
-
-&lt;p&gt;구조로 잘 돌아가고 있습니다.&lt;/p&gt;
-
-&lt;p&gt;코드 생성도 되고,&lt;/p&gt;
-
-&lt;p&gt;테스트도 잘 됩니다.&lt;/p&gt;
-
-&lt;p&gt;이제 조금 더 사용해보면서 어디까지 맡길 수 있는지 확인해봐야겠습니다.&lt;/p&gt;
-
-&lt;hr /&gt;
-
-&lt;h3 id=&quot;참고&quot;&gt;참고&lt;/h3&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href=&quot;https://youtu.be/dKQQs-z_E64&quot;&gt;YouTube 영상&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://github.com/lahuman/cokacremote&quot;&gt;cokacremote&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://github.com/lahuman/cokacremote/tree/docker-desktop-setup&quot;&gt;cokacremote - docker-desktop-setup&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content><author><name></name></author><category term="ai" /><category term="chatgpt" /><category term="codex" /><category term="mcp" /><category term="docker" /><summary type="html">Codex 토큰을 다 쓰고 유튜브 영상을 보다가, ChatGPT와 Docker를 이용해서 실제 개발환경을 연결해봤습니다.</summary></entry></feed>
+&lt;p&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;NVL&lt;/code&gt;을 썼는데도 집계 결과가 NULL이라면, 컬럼 값만 보지 말고 먼저 조회된 행이 실제로 있는지 확인해보면 됩니다.&lt;/p&gt;</content><author><name></name></author><category term="oracle" /><category term="sql" /><category term="database" /><summary type="html">AVG 안에 NVL을 사용했는데도 NULL이 반환되는 이유를 조회 행이 있는 경우와 없는 경우로 나눠 살펴봅니다.</summary></entry></feed>
